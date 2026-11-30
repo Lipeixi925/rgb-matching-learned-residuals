@@ -1,6 +1,6 @@
 # Portable reproduction package
 
-This repository contains the frozen analysis protocol, scientific code, minimal path-independent data adapters and aggregate result tables for a paired four-region evaluation of RGB matching and learned residuals on satellite building imagery under limited UAV supervision. It contains **no satellite/UAV imagery, building polygons, model weights or third-party data**.
+This repository contains the frozen analysis protocol, scientific code, minimal path-independent data adapters and aggregate result tables for a paired four-region evaluation of RGB matching and learned residuals on satellite building imagery under limited UAV supervision. It contains **no satellite/UAV imagery, building polygons, model weights or third-party data**. The code is released under the MIT License (see `LICENSE`); third-component notices are in `THIRD_PARTY_NOTICES.md`.
 
 ## Numerical provenance
 
