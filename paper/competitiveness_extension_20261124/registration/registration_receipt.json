@@ -1,0 +1,308 @@
+{
+  "status": "PASS",
+  "regions": [
+    {
+      "region": "SCAU",
+      "status": "PASS",
+      "training_matches": 107,
+      "testing_matches": 42,
+      "training_buildings": 111,
+      "testing_buildings": 63,
+      "training_buildings_with_matches": 56,
+      "testing_buildings_with_matches": 26,
+      "training_ransac_inliers": 17,
+      "training_ransac_inlier_fraction": 0.1588785046728972,
+      "transform_uav_to_satellite_pixel": [
+        [
+          0.9104893929709874,
+          0.0548557171573251,
+          0.7990721865331017
+        ],
+        [
+          -0.04242424415167707,
+          0.9981270798833549,
+          1.988611766690146
+        ]
+      ],
+      "test_uncorrected_residual_px_percentiles": [
+        0.4018601816174483,
+        2.474337492877778,
+        3.541658171344878,
+        7.589123302984534,
+        18.548577008483438,
+        21.2698934221038,
+        23.432363949266804
+      ],
+      "test_fitted_residual_px_percentiles": [
+        0.8585393362751317,
+        3.0020445665394964,
+        4.138386850433106,
+        6.593308379627483,
+        18.832151391187335,
+        21.566743798724893,
+        26.908735863001755
+      ],
+      "test_fitted_within_training_tolerance_fraction": 0.023809523809523808,
+      "target_resolution_m": null,
+      "test_uncorrected_residual_m_percentiles": null,
+      "test_fitted_residual_m_percentiles": null,
+      "method": {
+        "detector": "OpenCV SIFT",
+        "nfeatures": 1000,
+        "contrastThreshold": 0.01,
+        "edgeThreshold": 10,
+        "reciprocal_ratio": 0.75,
+        "maximum_raw_displacement_px": 24.0,
+        "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+        "ransac_threshold_px": 1.5,
+        "ransac_seed": 20261124,
+        "test_self_distribution_filter": false
+      },
+      "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+      "tie_point_csv_sha256": "e477f85681b80d225b1bc7450c263cad51d7e3b183f48dcfceef5c1733ea5701",
+      "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+      "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+      "model_outputs_used": false,
+      "evaluation_scores_used": false
+    },
+    {
+      "region": "Beigen",
+      "status": "PASS",
+      "training_matches": 148,
+      "testing_matches": 85,
+      "training_buildings": 221,
+      "testing_buildings": 100,
+      "training_buildings_with_matches": 99,
+      "testing_buildings_with_matches": 52,
+      "training_ransac_inliers": 36,
+      "training_ransac_inlier_fraction": 0.24324324324324326,
+      "transform_uav_to_satellite_pixel": [
+        [
+          0.9863328004031728,
+          -0.003909686665751302,
+          2.3731743481844108
+        ],
+        [
+          0.0037683374033433345,
+          1.0166023173382361,
+          -1.647644327947078
+        ]
+      ],
+      "test_uncorrected_residual_px_percentiles": [
+        0.38142658508491895,
+        1.0101530859413426,
+        2.697459462722578,
+        3.9726755243328102,
+        6.706673607813377,
+        8.643332672503137,
+        22.337555547239994
+      ],
+      "test_fitted_residual_px_percentiles": [
+        0.3560546836329925,
+        1.7495182871322228,
+        2.7046246505448073,
+        3.7995456602457485,
+        6.130215108469978,
+        9.276165416352582,
+        20.87266633087976
+      ],
+      "test_fitted_within_training_tolerance_fraction": 0.17647058823529413,
+      "target_resolution_m": null,
+      "test_uncorrected_residual_m_percentiles": null,
+      "test_fitted_residual_m_percentiles": null,
+      "method": {
+        "detector": "OpenCV SIFT",
+        "nfeatures": 1000,
+        "contrastThreshold": 0.01,
+        "edgeThreshold": 10,
+        "reciprocal_ratio": 0.75,
+        "maximum_raw_displacement_px": 24.0,
+        "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+        "ransac_threshold_px": 1.5,
+        "ransac_seed": 20261124,
+        "test_self_distribution_filter": false
+      },
+      "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+      "tie_point_csv_sha256": "5095918254fbcfbb20a762fb57d348945ea0c1e21860312f8dde8cb16c79c67b",
+      "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+      "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+      "model_outputs_used": false,
+      "evaluation_scores_used": false
+    },
+    {
+      "region": "Harlem",
+      "status": "PASS",
+      "training_matches": 237,
+      "testing_matches": 131,
+      "training_buildings": 165,
+      "testing_buildings": 176,
+      "training_buildings_with_matches": 107,
+      "testing_buildings_with_matches": 77,
+      "training_ransac_inliers": 35,
+      "training_ransac_inlier_fraction": 0.14767932489451477,
+      "transform_uav_to_satellite_pixel": [
+        [
+          1.0222144151000423,
+          0.021689876541460044,
+          -4.1526654669907135
+        ],
+        [
+          -0.0026162470191902192,
+          0.9891646348638568,
+          8.543181915630463
+        ]
+      ],
+      "test_uncorrected_residual_px_percentiles": [
+        0.6703313232893577,
+        11.62282826516697,
+        16.437836793820196,
+        19.404259310345886,
+        22.065113137333338,
+        22.685432632274008,
+        23.858941731703954
+      ],
+      "test_fitted_residual_px_percentiles": [
+        2.078648497612299,
+        8.262638232505857,
+        11.91736884930551,
+        14.47435425765462,
+        16.24832268409869,
+        17.415323473005152,
+        30.507047479248726
+      ],
+      "test_fitted_within_training_tolerance_fraction": 0.0,
+      "target_resolution_m": 0.25,
+      "test_uncorrected_residual_m_percentiles": [
+        0.16758283082233943,
+        2.9057070662917424,
+        4.109459198455049,
+        4.851064827586471,
+        5.5162782843333344,
+        5.671358158068502,
+        5.9647354329259885
+      ],
+      "test_fitted_residual_m_percentiles": [
+        0.5196621244030748,
+        2.0656595581264643,
+        2.9793422123263773,
+        3.618588564413655,
+        4.062080671024672,
+        4.353830868251288,
+        7.6267618698121815
+      ],
+      "method": {
+        "detector": "OpenCV SIFT",
+        "nfeatures": 1000,
+        "contrastThreshold": 0.01,
+        "edgeThreshold": 10,
+        "reciprocal_ratio": 0.75,
+        "maximum_raw_displacement_px": 24.0,
+        "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+        "ransac_threshold_px": 1.5,
+        "ransac_seed": 20261124,
+        "test_self_distribution_filter": false
+      },
+      "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+      "tie_point_csv_sha256": "aa31b2e1e141d1c3009031cbfd3e43e314f68dd9c04ecfb2c92cc1c24e610eb3",
+      "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+      "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+      "model_outputs_used": false,
+      "evaluation_scores_used": false
+    },
+    {
+      "region": "Steinhatchee",
+      "status": "PASS",
+      "training_matches": 82,
+      "testing_matches": 60,
+      "training_buildings": 237,
+      "testing_buildings": 246,
+      "training_buildings_with_matches": 57,
+      "testing_buildings_with_matches": 50,
+      "training_ransac_inliers": 11,
+      "training_ransac_inlier_fraction": 0.13414634146341464,
+      "transform_uav_to_satellite_pixel": [
+        [
+          0.9113668605384786,
+          0.028257396543425482,
+          10.199237084288688
+        ],
+        [
+          0.05305039946853556,
+          0.9833635140040837,
+          6.873161862762695
+        ]
+      ],
+      "test_uncorrected_residual_px_percentiles": [
+        1.152968261197877,
+        5.99644915822542,
+        9.638779315040235,
+        14.345434805500787,
+        21.15686419826188,
+        23.146531757852223,
+        23.895251344515614
+      ],
+      "test_fitted_residual_px_percentiles": [
+        1.1158297318053985,
+        5.641505475212279,
+        9.423326108196077,
+        14.627761575146664,
+        21.66816538041398,
+        26.215996811757776,
+        31.687445966738768
+      ],
+      "test_fitted_within_training_tolerance_fraction": 0.016666666666666666,
+      "target_resolution_m": 0.305,
+      "test_uncorrected_residual_m_percentiles": [
+        0.3516553196653525,
+        1.828916993258753,
+        2.9398276910872716,
+        4.37535761567774,
+        6.452843580469873,
+        7.059692186144928,
+        7.2880516600772625
+      ],
+      "test_fitted_residual_m_percentiles": [
+        0.34032806820064654,
+        1.7206591699397449,
+        2.8741144629998034,
+        4.461467280419733,
+        6.608790441026264,
+        7.995879027586122,
+        9.664671019855325
+      ],
+      "method": {
+        "detector": "OpenCV SIFT",
+        "nfeatures": 1000,
+        "contrastThreshold": 0.01,
+        "edgeThreshold": 10,
+        "reciprocal_ratio": 0.75,
+        "maximum_raw_displacement_px": 24.0,
+        "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+        "ransac_threshold_px": 1.5,
+        "ransac_seed": 20261124,
+        "test_self_distribution_filter": false
+      },
+      "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+      "tie_point_csv_sha256": "2d51baaf253b0173bc97b2da8b8947582a52eaa98e6c064ec94c01bc6a5fc086",
+      "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+      "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+      "model_outputs_used": false,
+      "evaluation_scores_used": false
+    }
+  ],
+  "surveyed_ground_control": false,
+  "absolute_registration_accuracy_claim": false,
+  "used_for_model_or_gate_selection": false,
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+  "outputs": {
+    "Beigen_registration.json": "25567d0b992ae36f90e10cc2fffbf0a9047b159091255742f0151d064183c086",
+    "Beigen_tie_points.csv": "5095918254fbcfbb20a762fb57d348945ea0c1e21860312f8dde8cb16c79c67b",
+    "Harlem_registration.json": "6dfc6da731e84679db784c457f0561579cb48540cc793f19abf7d7a339c1525e",
+    "Harlem_tie_points.csv": "aa31b2e1e141d1c3009031cbfd3e43e314f68dd9c04ecfb2c92cc1c24e610eb3",
+    "SCAU_registration.json": "fb78b45a9b49ce0d4c962e17805dec0b4805895112b08c02c82321a22486b089",
+    "SCAU_tie_points.csv": "e477f85681b80d225b1bc7450c263cad51d7e3b183f48dcfceef5c1733ea5701",
+    "Steinhatchee_registration.json": "147b7d1d0bb8e8f1bc55d691c091c178cbd3d190e0e1684b78f762aa3a6ec92e",
+    "Steinhatchee_tie_points.csv": "2d51baaf253b0173bc97b2da8b8947582a52eaa98e6c064ec94c01bc6a5fc086"
+  }
+}

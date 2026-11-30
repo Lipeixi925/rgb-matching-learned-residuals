@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "model_check": {
+    "cmcnn": {
+      "parameters": 11011,
+      "convolution_macs": 179306496
+    },
+    "cmrrdb": {
+      "parameters": 10938,
+      "convolution_macs": 177684480
+    },
+    "fsgr": {
+      "trainable_parameters": 11011,
+      "fixed_low_pass_macs": 1228800,
+      "unit_gates_equal_cmcnn": true,
+      "zero_gates_equal_affine": true,
+      "cnn_to_rrdb_mac_ratio": 1.0091286307053942,
+      "fsgr_to_rrdb_mac_ratio": 1.0160442600276625
+    }
+  },
+  "training_smoke": {
+    "cmcnn": {
+      "output_shape": [
+        2,
+        3,
+        128,
+        128
+      ],
+      "finite_loss": true,
+      "backward_and_optimizer_step": true
+    },
+    "cmrrdb": {
+      "output_shape": [
+        2,
+        3,
+        128,
+        128
+      ],
+      "finite_loss": true,
+      "backward_and_optimizer_step": true
+    }
+  },
+  "scientific_data_accessed": false,
+  "evaluation_scores_computed": false,
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "1a24d1d108f4eff65429bd05fbe88a6a3aa7897708232bee95ee63b6cf9d37ad",
+  "models_sha256": "15ea4879ac8c3d38f5ab0ac970331d82e8de72e2c1ee7d7d2998a33b38203692"
+}

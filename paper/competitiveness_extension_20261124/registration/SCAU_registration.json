@@ -1,0 +1,936 @@
+{
+  "region": "SCAU",
+  "status": "PASS",
+  "training_matches": 107,
+  "testing_matches": 42,
+  "training_buildings": 111,
+  "testing_buildings": 63,
+  "training_buildings_with_matches": 56,
+  "testing_buildings_with_matches": 26,
+  "training_ransac_inliers": 17,
+  "training_ransac_inlier_fraction": 0.1588785046728972,
+  "transform_uav_to_satellite_pixel": [
+    [
+      0.9104893929709874,
+      0.0548557171573251,
+      0.7990721865331017
+    ],
+    [
+      -0.04242424415167707,
+      0.9981270798833549,
+      1.988611766690146
+    ]
+  ],
+  "test_uncorrected_residual_px_percentiles": [
+    0.4018601816174483,
+    2.474337492877778,
+    3.541658171344878,
+    7.589123302984534,
+    18.548577008483438,
+    21.2698934221038,
+    23.432363949266804
+  ],
+  "test_fitted_residual_px_percentiles": [
+    0.8585393362751317,
+    3.0020445665394964,
+    4.138386850433106,
+    6.593308379627483,
+    18.832151391187335,
+    21.566743798724893,
+    26.908735863001755
+  ],
+  "test_fitted_within_training_tolerance_fraction": 0.023809523809523808,
+  "target_resolution_m": null,
+  "test_uncorrected_residual_m_percentiles": null,
+  "test_fitted_residual_m_percentiles": null,
+  "building_counts": [
+    {
+      "id": "SCAU-B0003",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0006",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0007",
+      "split": "val",
+      "matches": 5
+    },
+    {
+      "id": "SCAU-B0008",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0009",
+      "split": "val",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0013",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0014",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0016",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0018",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0020",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0021",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0023",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0025",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0027",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0028",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0032",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0033",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0035",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0036",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0038",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0039",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0040",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0041",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0045",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0046",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0047",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0052",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0053",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0054",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0056",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0057",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0058",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0059",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0060",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0065",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0067",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0068",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0070",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0071",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0072",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0074",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0079",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0081",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0082",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0083",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0084",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0085",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0086",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0088",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0089",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0091",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0095",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0097",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0098",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0102",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0103",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0104",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0105",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0108",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0109",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0110",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0111",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0116",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0119",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0120",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0121",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0122",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0123",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0124",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0125",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0126",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0130",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0132",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0134",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0135",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0140",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0142",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0143",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0144",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0145",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0148",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0151",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0152",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0158",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0160",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0162",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0164",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0166",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0168",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0169",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0170",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0171",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0172",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0173",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0176",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0177",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0178",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0179",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0180",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0181",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0182",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0184",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0185",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0187",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0188",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0189",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0191",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0192",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0193",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0195",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0196",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0199",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0200",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0202",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0204",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0205",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0207",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0210",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0212",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0213",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0214",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0216",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0219",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0220",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0221",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "SCAU-B0222",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0223",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0224",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0225",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0226",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0227",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0230",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0233",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0235",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0238",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0240",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0241",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0244",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0246",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0247",
+      "split": "train",
+      "matches": 6
+    },
+    {
+      "id": "SCAU-B0249",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0250",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "SCAU-B0251",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0255",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0256",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0257",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0259",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0260",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0262",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0264",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0267",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "SCAU-B0270",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0272",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0273",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0278",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0279",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0282",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0285",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0288",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0289",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0290",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0292",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0293",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-B0295",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0296",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0297",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0300",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0304",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0305",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0306",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0307",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0308",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "SCAU-B0310",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "SCAU-NEW-20261110-01",
+      "split": "train",
+      "matches": 1
+    }
+  ],
+  "method": {
+    "detector": "OpenCV SIFT",
+    "nfeatures": 1000,
+    "contrastThreshold": 0.01,
+    "edgeThreshold": 10,
+    "reciprocal_ratio": 0.75,
+    "maximum_raw_displacement_px": 24.0,
+    "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+    "ransac_threshold_px": 1.5,
+    "ransac_seed": 20261124,
+    "test_self_distribution_filter": false
+  },
+  "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+  "tie_point_csv_sha256": "e477f85681b80d225b1bc7450c263cad51d7e3b183f48dcfceef5c1733ea5701",
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+  "model_outputs_used": false,
+  "evaluation_scores_used": false
+}

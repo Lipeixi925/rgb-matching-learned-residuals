@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "regions": {
+    "SCAU": {
+      "arrays_exact": 174,
+      "score_exact": 174
+    },
+    "Beigen": {
+      "arrays_exact": 321,
+      "score_exact": 321
+    }
+  },
+  "module_isolation": true
+}

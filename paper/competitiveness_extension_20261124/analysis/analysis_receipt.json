@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "cells": 24,
+  "method_run_records": 264,
+  "paired_radiometric_rows": 360,
+  "paired_radiometric_summary_rows": 40,
+  "selection_rows": 24,
+  "paired_geometry_rows": 360,
+  "all_registered_cells_retained": true,
+  "geometry_complete": true,
+  "registration_regions": 4,
+  "results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "1a583ae10b9f1a583f5e5484f440d245294c2c716643a424e572aa7c8a4c132e",
+  "outputs": {
+    "compute_comparison.json": "44458dd4ffe420a8cd415714d3c816785ff1cd947a9c6794e0f815e1c177ce63",
+    "EXTENSION_RESULTS.md": "b87624e601926dc58b686700068e7e505e6b09715d139f84b3681425417fa90e",
+    "extension_run_metrics.csv": "16fe5eef99c28c9566114967b0f97ba1fc873ef0ae76a77146de8d05b3fd7237",
+    "paired_geometry_deltas.csv": "b3c39271e426ed4663c266a2f9b5a1569c42e761e79428c2fbc57d6bb2311ba6",
+    "paired_radiometric_deltas.csv": "9dda5b79ef1ac2e204be755c6a1f664674114e895d0472bc88099f9aecdd71a4",
+    "paired_radiometric_summary.csv": "39692bc766f255734018ad04561f6874625cd3144e6cee249336b5f66e1ab6f6",
+    "region_method_summary.csv": "bfe45d3d89f9767f3cac83fa992d8ba242bc51c6ef4c358556497ce21924a7f8",
+    "selection_summary.csv": "c113e484e9af2389fb9fc5592f715d1ac66acf4682efc2dee5c8c2946a8873bb"
+  }
+}

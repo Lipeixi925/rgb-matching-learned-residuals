@@ -1,0 +1,458 @@
+{
+  "protocol_sha256": "2d614921f933e7a08934120990e4101c1ae1595c6cca6b6161340694e412cca8",
+  "code_sha256": "037bb5e92250d768719526c606523df97682c6692ab5e3ae29e899a37cead91f",
+  "legacy_scau_code_sha256": "7708d64aba1bd8670846f81ae0a000b700f1e0a69e6844382d1b6a21e21dc9f4",
+  "legacy_beigen_code_sha256": "42ac3d2b067f2f61b9d4a48ed7680d550f13cffa1f5d5cde35ab5164ccbb7594",
+  "rrdb_code_sha256": "fb5d10f4f90d6a14d1a7dcdbcd558cad9b4b0cf9266057ada9224a62de297902",
+  "dataset_sha256": {
+    "SCAU": "71f5df50bca5432edfccdf96bb5241b9a78c2f05b9f933025144064a3a4d39aa",
+    "Beigen": "f8b3ff9fd0247acebcb0377c46e9ba5bdd5a505831cf9aef6dafef7f8850324a"
+  },
+  "sampling_seeds": [
+    20261113,
+    20261114,
+    20261115
+  ],
+  "optimisation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "budgets": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "tiny_lrs": [
+    0.0001,
+    0.0003,
+    0.001
+  ],
+  "tiny_steps": [
+    500,
+    1000,
+    2000
+  ],
+  "rrdb_lrs": [
+    5e-05,
+    0.0002
+  ],
+  "rrdb_steps": [
+    500,
+    2000,
+    4000
+  ],
+  "ridge_lambdas": [
+    1e-06,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 8
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 16
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 8
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 16
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    }
+  ],
+  "rrdb_cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 4
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    }
+  ],
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "created_utc": "2026-11-16T06:29:46Z"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "bootstrap_rows": 48,
+  "long_rows": 6,
+  "rcan_rows": 8,
+  "source_results_sha256": "4f09fd58d2e261d006702ef1e52019396aeac3efdd23dd9310604376b1c45741",
+  "verification_sha256": "d82b592b0fbe1841d105ea82a9fe6aa1ccaacec50e21e02dbfb7b2416ee92542",
+  "tables_sha256": "40bda9407eb59dc3956c3c3600419e7ef75cbf298db85244736e37e443a60390",
+  "scientific_values_recalculated": false
+}

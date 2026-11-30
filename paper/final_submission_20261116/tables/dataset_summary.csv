@@ -1,0 +1,3 @@
+﻿region,train_buildings,development_buildings,frozen_check_buildings,untouched_buffer_buildings,minimum_train_development_context_distance_m,train_median_supervised_fraction,development_median_supervised_fraction,train_median_supported_area_m2,development_median_supported_area_m2
+SCAU,111,63,0,0,127.5,0.5434122848691402,0.6392351905711658,330.0,238.0625
+Beigen,221,100,93,54,52.29005641611032,0.8669053171397109,0.8852712643455614,40.8125,50.40625

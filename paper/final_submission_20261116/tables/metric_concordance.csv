@@ -1,0 +1,13 @@
+﻿evaluation,region,task,budget,method,runs,macro_positive,pooled_positive,gradient_lower,jointly_favourable
+development,Beigen,controlled,32,rrdb_affine_residual,9,9,9,4,4
+development,Beigen,controlled,32,tiny_affine_residual,9,9,9,9,9
+development,Beigen,real,32,rrdb_affine_residual,9,6,5,7,5
+development,Beigen,real,32,tiny_affine_residual,9,7,7,5,5
+development,SCAU,controlled,32,rrdb_affine_residual,9,9,9,9,9
+development,SCAU,controlled,32,tiny_affine_residual,9,9,9,9,9
+development,SCAU,real,32,rrdb_affine_residual,9,8,3,3,1
+development,SCAU,real,32,tiny_affine_residual,9,6,3,0,0
+frozen_check,Beigen,controlled,32,rrdb_affine_residual,9,9,4,5,4
+frozen_check,Beigen,controlled,32,tiny_affine_residual,9,9,9,9,9
+frozen_check,Beigen,real,32,rrdb_affine_residual,9,7,6,7,5
+frozen_check,Beigen,real,32,tiny_affine_residual,9,5,7,5,5

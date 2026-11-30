@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "runs": 264,
+  "building_rows": 38610,
+  "metrics": [
+    "edge_chamfer_px",
+    "boundary_edge_chamfer_px",
+    "corner_chamfer_px",
+    "target_edge_orientation_mae_deg"
+  ],
+  "empty_geometry_cases_are_null": true,
+  "used_for_selection": false,
+  "surveyed_ground_truth": false,
+  "source_results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "02a9f60b5e8b454906443c635e9b603ffb2f00aef68fa5ac9e50cf74c91991fd",
+  "outputs": {
+    "geometry_building_metrics.csv": "850e268c8df0fc7abb819ed9190d7fb5e0e795195723894bd898a6fd3fb0cad5",
+    "geometry_run_metrics.csv": "a218a5f3f45851220f3eebc83d6a3e61c0d609c61e1c7473cfc44a5c66f5eefb"
+  }
+}

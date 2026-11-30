@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "deterministic_tensors_exact": true,
+  "repeat_run": "runs/final_uav_budget_20261116/SCAU_real_s20261113_n32/determinism_repeat_tiny_seed42",
+  "result_counts": {
+    "results_development.json": 390,
+    "results_locked93.json": 60
+  },
+  "expected_development": 390,
+  "expected_locked": 60,
+  "protocol_sha256": "2d614921f933e7a08934120990e4101c1ae1595c6cca6b6161340694e412cca8",
+  "code_sha256": "037bb5e92250d768719526c606523df97682c6692ab5e3ae29e899a37cead91f",
+  "result_hashes": {
+    "results_development.json": "bfb03b51214ce690d11ecbdf72256c8fe749c8dd1a2898ea615f25668d687678",
+    "results_locked93.json": "1fff8d9cbd2b0a4357db39c0b0657c92575cc2d0a356e182977584b74ed3f0d5"
+  }
+}

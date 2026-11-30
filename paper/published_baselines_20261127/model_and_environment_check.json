@@ -1,0 +1,192 @@
+{
+  "protocol_sha256": "95b4dfca227acf1a951a647bd66d90050df43470a6fd46b6525889a6c05e4141",
+  "code_sha256": "b644799c20c34450503023048169c020f0d44e1b3300e410b2a8a9561e94ce28",
+  "models_sha256": "72e6f9c4f4ea97cd9fb243876204f925682e627899c7e99aca04b5b0e5a0f0a3",
+  "extension_manifest_sha256": "3538be17a6a0840e9cfd8a5d37f1097a33a20bff873123d39bda1ddcaf737a85",
+  "extension_protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "extension_results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+  "cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    }
+  ],
+  "families": [
+    "edsr",
+    "srcnn"
+  ],
+  "learning_rates": [
+    0.0001,
+    0.0003,
+    0.001
+  ],
+  "checkpoints": [
+    500,
+    1000,
+    2000,
+    4000
+  ],
+  "optimisation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_seed": 42,
+  "comparison_basis": "matched supervision budget, not matched compute",
+  "model_check": {
+    "edsr": {
+      "parameters": 1227340,
+      "convolution_macs": 5018222592
+    },
+    "srcnn": {
+      "parameters": 69251,
+      "convolution_macs": 1132986368
+    },
+    "comparison_basis": "matched supervision budget, not matched compute"
+  },
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "created_utc": "2026-11-27T21:19:02Z"
+}

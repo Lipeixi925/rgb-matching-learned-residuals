@@ -1,0 +1,8 @@
+# Python packages for the authorised-pair workflow.
+# Python itself is a runtime prerequisite, not a pip dependency; see ENVIRONMENT.md.
+# Install the PyTorch build appropriate for the authorised CPU/CUDA environment.
+# The frozen run used the local +cu128 build recorded in ENVIRONMENT.md.
+numpy==2.4.3
+torch==2.11.0
+matplotlib==3.11.0
+shapely==2.1.2

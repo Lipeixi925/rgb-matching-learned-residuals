@@ -1,0 +1,1671 @@
+{
+  "region": "Beigen",
+  "status": "PASS",
+  "training_matches": 148,
+  "testing_matches": 85,
+  "training_buildings": 221,
+  "testing_buildings": 100,
+  "training_buildings_with_matches": 99,
+  "testing_buildings_with_matches": 52,
+  "training_ransac_inliers": 36,
+  "training_ransac_inlier_fraction": 0.24324324324324326,
+  "transform_uav_to_satellite_pixel": [
+    [
+      0.9863328004031728,
+      -0.003909686665751302,
+      2.3731743481844108
+    ],
+    [
+      0.0037683374033433345,
+      1.0166023173382361,
+      -1.647644327947078
+    ]
+  ],
+  "test_uncorrected_residual_px_percentiles": [
+    0.38142658508491895,
+    1.0101530859413426,
+    2.697459462722578,
+    3.9726755243328102,
+    6.706673607813377,
+    8.643332672503137,
+    22.337555547239994
+  ],
+  "test_fitted_residual_px_percentiles": [
+    0.3560546836329925,
+    1.7495182871322228,
+    2.7046246505448073,
+    3.7995456602457485,
+    6.130215108469978,
+    9.276165416352582,
+    20.87266633087976
+  ],
+  "test_fitted_within_training_tolerance_fraction": 0.17647058823529413,
+  "target_resolution_m": null,
+  "test_uncorrected_residual_m_percentiles": null,
+  "test_fitted_residual_m_percentiles": null,
+  "building_counts": [
+    {
+      "id": "B-0259",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0260",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0261",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0268",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0297",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0298",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0299",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0300",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0301",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0302",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0303",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0304",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0305",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0306",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0307",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "B-0308",
+      "split": "val",
+      "matches": 5
+    },
+    {
+      "id": "B-0309",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "B-0310",
+      "split": "val",
+      "matches": 5
+    },
+    {
+      "id": "B-0311",
+      "split": "val",
+      "matches": 5
+    },
+    {
+      "id": "B-0312",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0319",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0320",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0321",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0322",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0323",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0324",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0325",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0326",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0327",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0328",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0329",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0330",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0331",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0333",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0334",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0335",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0336",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0337",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0338",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0339",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0340",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0344",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0349",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0350",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0351",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0352",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0353",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0359",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0360",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0361",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0362",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0363",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0364",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0366",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0367",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0368",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0369",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0370",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0371",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0372",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0373",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0374",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0375",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0376",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0377",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0378",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0379",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0380",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "B-0383",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0384",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0385",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0386",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0387",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0388",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0389",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0390",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0391",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0392",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0393",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0394",
+      "split": "val",
+      "matches": 5
+    },
+    {
+      "id": "B-0395",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0396",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0397",
+      "split": "val",
+      "matches": 3
+    },
+    {
+      "id": "B-0398",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0399",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0400",
+      "split": "val",
+      "matches": 2
+    },
+    {
+      "id": "B-0401",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0402",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0403",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0404",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0405",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0406",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0407",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0408",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0409",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0410",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0411",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0412",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0413",
+      "split": "val",
+      "matches": 0
+    },
+    {
+      "id": "B-0419",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0420",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0422",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0426",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0427",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0428",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0431",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0435",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0442",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0446",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0447",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0448",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0450",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0451",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0452",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0453",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0454",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0455",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0456",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0457",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0458",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0459",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0460",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0461",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0462",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0463",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0464",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0465",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0466",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0467",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0468",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0469",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0470",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0471",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0472",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0473",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0474",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0475",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0476",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0477",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0478",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0479",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0480",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0481",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0482",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0483",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0484",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0485",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0486",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0487",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0488",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0490",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0491",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0492",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0493",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0494",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0495",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0496",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0497",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0498",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0499",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0500",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0501",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "B-0502",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0503",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0504",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0509",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0510",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0511",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0512",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0513",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0514",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0515",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0516",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0517",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0519",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0520",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0521",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0522",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0523",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0524",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0525",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0526",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0527",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0528",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0529",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0534",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0535",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0536",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0537",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0538",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0540",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0541",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0542",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0543",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0544",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0545",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0546",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0547",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0548",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0549",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0550",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0551",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0552",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0553",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0554",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0555",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0556",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0557",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0558",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0560",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0561",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0562",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0563",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0564",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0570",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0571",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0572",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0573",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0574",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0575",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0576",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0577",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0578",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0579",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0580",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0581",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0582",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0583",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0584",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0585",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0586",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0587",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0588",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0589",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0590",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0591",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0592",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0593",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0594",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0595",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0596",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0597",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0598",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0599",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0600",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0601",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0602",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0603",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0604",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0605",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0606",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0607",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0608",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0609",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0610",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0611",
+      "split": "train",
+      "matches": 3
+    },
+    {
+      "id": "B-0612",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "B-0621",
+      "split": "val",
+      "matches": 1
+    },
+    {
+      "id": "B-0624",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0625",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0627",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0628",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0629",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0630",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0631",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0633",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0634",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0635",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0636",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0637",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0641",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0642",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0643",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0644",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0645",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0646",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0647",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0648",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0649",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0650",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0651",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0652",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0653",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0654",
+      "split": "train",
+      "matches": 4
+    },
+    {
+      "id": "B-0655",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0656",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0657",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0660",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0661",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0662",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0663",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0664",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0665",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0666",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0667",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0668",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0669",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0670",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0671",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0672",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0681",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0689",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0690",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0691",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0692",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0695",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0696",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0697",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0698",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0699",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0700",
+      "split": "train",
+      "matches": 2
+    },
+    {
+      "id": "B-0703",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0704",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0705",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0706",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0707",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0708",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0709",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0710",
+      "split": "train",
+      "matches": 0
+    },
+    {
+      "id": "B-0711",
+      "split": "train",
+      "matches": 1
+    },
+    {
+      "id": "B-0712",
+      "split": "train",
+      "matches": 0
+    }
+  ],
+  "method": {
+    "detector": "OpenCV SIFT",
+    "nfeatures": 1000,
+    "contrastThreshold": 0.01,
+    "edgeThreshold": 10,
+    "reciprocal_ratio": 0.75,
+    "maximum_raw_displacement_px": 24.0,
+    "fit": "affine UAV-to-satellite pixel transform, RANSAC on training buildings only",
+    "ransac_threshold_px": 1.5,
+    "ransac_seed": 20261124,
+    "test_self_distribution_filter": false
+  },
+  "interpretation": "Spatially separated image-derived tie-point residuals on geospatially resampled paired satellite/UAV images. Not surveyed ground control or absolute registration accuracy. All fixed-threshold test candidates are included in residual percentiles.",
+  "tie_point_csv_sha256": "5095918254fbcfbb20a762fb57d348945ea0c1e21860312f8dde8cb16c79c67b",
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "54a188ba58696f3f8b22b8bd13e9010d2b0328633e3d6efe0b7b60efe5cd58bb",
+  "model_outputs_used": false,
+  "evaluation_scores_used": false
+}

@@ -1,0 +1,531 @@
+{
+  "baseline_bootstrap": {
+    "caption": "Table S13. Paired building-level bootstrap intervals for the published-baseline-minus-affine contrast.",
+    "columns": [
+      "Region",
+      "Input",
+      "Sampling",
+      "Baseline",
+      "Δ macro PSNR (dB)",
+      "95% bootstrap interval"
+    ],
+    "rows": [
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261113",
+        "EDSR",
+        "−0.014",
+        "−0.166 to +0.139"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261113",
+        "SRCNN",
+        "−0.002",
+        "−0.143 to +0.146"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261114",
+        "EDSR",
+        "+0.003",
+        "−0.167 to +0.174"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261114",
+        "SRCNN",
+        "−0.107",
+        "−0.306 to +0.093"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261115",
+        "EDSR",
+        "−0.066",
+        "−0.219 to +0.087"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "20261115",
+        "SRCNN",
+        "−0.078",
+        "−0.231 to +0.083"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261113",
+        "EDSR",
+        "+0.170",
+        "+0.088 to +0.250"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261113",
+        "SRCNN",
+        "+0.145",
+        "+0.087 to +0.201"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261114",
+        "EDSR",
+        "−0.049",
+        "−0.136 to +0.031"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261114",
+        "SRCNN",
+        "+0.143",
+        "+0.098 to +0.189"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261115",
+        "EDSR",
+        "+0.030",
+        "−0.038 to +0.094"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "20261115",
+        "SRCNN",
+        "+0.039",
+        "−0.010 to +0.083"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261113",
+        "EDSR",
+        "+0.330",
+        "+0.166 to +0.498"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261113",
+        "SRCNN",
+        "+0.302",
+        "+0.135 to +0.470"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261114",
+        "EDSR",
+        "−0.309",
+        "−0.520 to −0.092"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261114",
+        "SRCNN",
+        "+0.225",
+        "+0.099 to +0.354"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261115",
+        "EDSR",
+        "+0.082",
+        "−0.073 to +0.234"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "20261115",
+        "SRCNN",
+        "−0.080",
+        "−0.268 to +0.088"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261113",
+        "EDSR",
+        "−0.032",
+        "−0.118 to +0.051"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261113",
+        "SRCNN",
+        "−0.037",
+        "−0.113 to +0.036"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261114",
+        "EDSR",
+        "+0.077",
+        "−0.012 to +0.162"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261114",
+        "SRCNN",
+        "+0.041",
+        "−0.028 to +0.112"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261115",
+        "EDSR",
+        "−0.005",
+        "−0.098 to +0.093"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "20261115",
+        "SRCNN",
+        "−0.062",
+        "−0.151 to +0.027"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261113",
+        "EDSR",
+        "−0.253",
+        "−0.475 to −0.021"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261113",
+        "SRCNN",
+        "−0.424",
+        "−0.553 to −0.302"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261114",
+        "EDSR",
+        "−0.275",
+        "−0.416 to −0.140"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261114",
+        "SRCNN",
+        "−0.597",
+        "−0.751 to −0.446"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261115",
+        "EDSR",
+        "+0.004",
+        "−0.151 to +0.160"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "20261115",
+        "SRCNN",
+        "−0.387",
+        "−0.504 to −0.268"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261113",
+        "EDSR",
+        "−0.009",
+        "−0.157 to +0.118"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261113",
+        "SRCNN",
+        "−0.055",
+        "−0.181 to +0.058"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261114",
+        "EDSR",
+        "+0.118",
+        "+0.000 to +0.228"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261114",
+        "SRCNN",
+        "−0.038",
+        "−0.161 to +0.070"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261115",
+        "EDSR",
+        "+0.228",
+        "+0.092 to +0.357"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "20261115",
+        "SRCNN",
+        "−0.002",
+        "−0.133 to +0.111"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261113",
+        "EDSR",
+        "+0.690",
+        "+0.512 to +0.860"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261113",
+        "SRCNN",
+        "+0.483",
+        "+0.304 to +0.672"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261114",
+        "EDSR",
+        "+0.076",
+        "−0.140 to +0.286"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261114",
+        "SRCNN",
+        "+0.413",
+        "+0.250 to +0.579"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261115",
+        "EDSR",
+        "+0.484",
+        "+0.311 to +0.659"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "20261115",
+        "SRCNN",
+        "+0.455",
+        "+0.299 to +0.617"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261113",
+        "EDSR",
+        "+0.989",
+        "+0.825 to +1.164"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261113",
+        "SRCNN",
+        "+0.770",
+        "+0.645 to +0.901"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261114",
+        "EDSR",
+        "+0.909",
+        "+0.760 to +1.064"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261114",
+        "SRCNN",
+        "+0.810",
+        "+0.696 to +0.920"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261115",
+        "EDSR",
+        "+0.972",
+        "+0.831 to +1.123"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "20261115",
+        "SRCNN",
+        "+0.086",
+        "−0.011 to +0.179"
+      ]
+    ],
+    "footer": "Per-building differences were averaged over the three optimisation seeds of each sampling permutation and resampled over evaluation buildings 5,000 times (seed 20261129). Intervals are percentile 2.5th-97.5th ranges conditional on the fitted runs; they are not population intervals. No training or inference was performed for this table."
+  },
+  "baseline_long_schedule": {
+    "caption": "Table S14. Long-schedule EDSR control at the two development cells (20,000 updates available, sampling 20261113).",
+    "columns": [
+      "Region",
+      "Input",
+      "Optimisation seed",
+      "Macro PSNR (dB)",
+      "Δ vs affine (dB)",
+      "Δ vs CM-CNN (dB)"
+    ],
+    "rows": [
+      [
+        "SCAU",
+        "Observed satellite",
+        "42",
+        "16.4996",
+        "−0.404",
+        "−0.485"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "43",
+        "16.6726",
+        "−0.231",
+        "−0.213"
+      ],
+      [
+        "SCAU",
+        "Observed satellite",
+        "44",
+        "16.7996",
+        "−0.104",
+        "−0.250"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "42",
+        "17.4179",
+        "−0.431",
+        "−0.441"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "43",
+        "17.7422",
+        "−0.107",
+        "−0.085"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "44",
+        "17.7350",
+        "−0.114",
+        "−0.159"
+      ]
+    ],
+    "footer": "Inner validation selected the 1,000-update checkpoint in both cells. The control tests whether the 4,000-update cap of the main baseline grid drives the negative result; it does not replace the 24-cell grid."
+  },
+  "baseline_rcan": {
+    "caption": "Table S15. RCAN-style modern baseline at sampling 20261113: paired changes from affine and from CM-CNN.",
+    "columns": [
+      "Region",
+      "Input",
+      "RCAN macro PSNR (dB)",
+      "RCAN − affine (dB)",
+      "RCAN − CM-CNN (dB)"
+    ],
+    "rows": [
+      [
+        "SCAU",
+        "Observed satellite",
+        "16.7429",
+        "−0.161 (−0.512 to +0.040)",
+        "−0.230 (−0.494 to −0.041)"
+      ],
+      [
+        "SCAU",
+        "Controlled",
+        "26.4139",
+        "+0.090 (+0.062 to +0.129)",
+        "−0.310 (−0.322 to −0.301)"
+      ],
+      [
+        "Beigen",
+        "Observed satellite",
+        "17.6878",
+        "−0.161 (−0.480 to +0.142)",
+        "−0.172 (−0.490 to +0.163)"
+      ],
+      [
+        "Beigen",
+        "Controlled",
+        "28.6324",
+        "−0.202 (−0.243 to −0.178)",
+        "−0.528 (−0.585 to −0.477)"
+      ],
+      [
+        "Harlem",
+        "Observed satellite",
+        "9.9844",
+        "−0.392 (−0.465 to −0.346)",
+        "−0.345 (−0.550 to −0.026)"
+      ],
+      [
+        "Harlem",
+        "Controlled",
+        "26.8918",
+        "−0.084 (−0.122 to −0.026)",
+        "−0.640 (−0.665 to −0.607)"
+      ],
+      [
+        "Steinhatchee",
+        "Observed satellite",
+        "12.9885",
+        "+0.708 (+0.557 to +0.859)",
+        "+0.571 (+0.296 to +0.838)"
+      ],
+      [
+        "Steinhatchee",
+        "Controlled",
+        "27.4280",
+        "+0.835 (+0.807 to +0.878)",
+        "−0.286 (−0.339 to −0.210)"
+      ]
+    ],
+    "footer": "RCAN uses 10 residual groups of five blocks, 64 features and channel attention (4,136,724 parameters, 16,795,853,824 convolution MACs); this is a reduced-depth variant of the published 20-block groups. Values are means over three seeds; parentheses give the observed range. Only the 20261113 sampling permutation was run for this baseline."
+  }
+}

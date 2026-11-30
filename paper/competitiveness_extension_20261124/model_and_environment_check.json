@@ -1,0 +1,226 @@
+{
+  "protocol_sha256": "e40cb34a3f1daebe17d2100f61e4af8c1eb47d057f4ab28288850c4dd9bbc623",
+  "code_sha256": "6bc06b4afbcccb511ed24b6167efc431c3fde35f84da3257736198ad1c9447ae",
+  "models_sha256": "15ea4879ac8c3d38f5ab0ac970331d82e8de72e2c1ee7d7d2998a33b38203692",
+  "frozen_code_sha256": "037bb5e92250d768719526c606523df97682c6692ab5e3ae29e899a37cead91f",
+  "legacy_scau_code_sha256": "7708d64aba1bd8670846f81ae0a000b700f1e0a69e6844382d1b6a21e21dc9f4",
+  "legacy_beigen_code_sha256": "42ac3d2b067f2f61b9d4a48ed7680d550f13cffa1f5d5cde35ab5164ccbb7594",
+  "main_dataset_sha256": {
+    "SCAU": "71f5df50bca5432edfccdf96bb5241b9a78c2f05b9f933025144064a3a4d39aa",
+    "Beigen": "f8b3ff9fd0247acebcb0377c46e9ba5bdd5a505831cf9aef6dafef7f8850324a"
+  },
+  "external_manifest_sha256": {
+    "Harlem": "b9b6466fbefe0bc365601e2f33e5910ae3586660aa304a8bbf6b77f93ae21379",
+    "Steinhatchee": "c304595387daf33837b3c2ce27af8b021bf8878d4f8003d9a32666f4b614a2fa"
+  },
+  "regions": [
+    "SCAU",
+    "Beigen",
+    "Harlem",
+    "Steinhatchee"
+  ],
+  "tasks": [
+    "real",
+    "controlled"
+  ],
+  "sampling_seeds": [
+    20261113,
+    20261114,
+    20261115
+  ],
+  "optimisation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_seed": 42,
+  "budget": 32,
+  "fit_count": 24,
+  "learning_rates": [
+    0.0001,
+    0.0003,
+    0.001
+  ],
+  "checkpoints": [
+    500,
+    1000,
+    2000
+  ],
+  "gates": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261115,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261114,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261115,
+      "budget": 32
+    }
+  ],
+  "model_check": {
+    "cmcnn": {
+      "parameters": 11011,
+      "convolution_macs": 179306496
+    },
+    "cmrrdb": {
+      "parameters": 10938,
+      "convolution_macs": 177684480
+    },
+    "fsgr": {
+      "trainable_parameters": 11011,
+      "fixed_low_pass_macs": 1228800,
+      "unit_gates_equal_cmcnn": true,
+      "zero_gates_equal_affine": true,
+      "cnn_to_rrdb_mac_ratio": 1.0091286307053942,
+      "fsgr_to_rrdb_mac_ratio": 1.0160442600276625
+    }
+  },
+  "evaluation_gate": "all 24 cells require analytic coefficients and both families' three final checkpoints",
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "created_utc": "2026-11-24T13:51:30Z"
+}

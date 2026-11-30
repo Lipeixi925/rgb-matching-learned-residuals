@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "diagnostic": "A jointly favourable run has macro PSNR delta > 0, pooled PSNR delta > 0 and macro gradient MSE delta < 0 against the same sampling permutation's affine model.",
+  "scope": "Post hoc descriptive diagnostic over the frozen 32-building runs; not used for selection and not a population-level probability or significance test.",
+  "source_inputs": {
+    "run_metrics_development.csv": "db554304235f99d4a9010fcba3eab6da3b5631cecef0a913fc5e521710056606",
+    "run_metrics_locked93.csv": "1e4c553b931be1a79793359306f578d096c9067afb0c2639a297871001b77eee"
+  },
+  "rows": 12,
+  "runs_per_group": 9,
+  "new_primary_endpoint": false,
+  "new_training_or_inference": false,
+  "output_sha256": "7288b2e45a6fe48c633e3d1d204dfcc82b6935150ab2798b0dfd34e24bf88e72"
+}

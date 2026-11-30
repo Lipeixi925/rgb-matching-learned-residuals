@@ -1,0 +1,145 @@
+{
+  "regions": {
+    "SCAU": {
+      "train_buildings": 111,
+      "development_buildings": 63,
+      "minimum_train_development_context_distance_m": 127.5,
+      "source_sha256": "71f5df50bca5432edfccdf96bb5241b9a78c2f05b9f933025144064a3a4d39aa",
+      "train": {
+        "median_supervised_fraction": 0.5434122848691402,
+        "q25_supervised_fraction": 0.3414829723298646,
+        "q75_supervised_fraction": 0.7794898218970523,
+        "median_supported_area_m2": 330.0,
+        "total_supported_area_m2": 37805.125
+      },
+      "development": {
+        "median_supervised_fraction": 0.6392351905711658,
+        "q25_supervised_fraction": 0.40539370750860154,
+        "q75_supervised_fraction": 0.859604593883948,
+        "median_supported_area_m2": 238.0625,
+        "total_supported_area_m2": 16655.375
+      }
+    },
+    "Beigen": {
+      "train_buildings": 221,
+      "development_buildings": 100,
+      "minimum_train_development_context_distance_m": 52.29005641611032,
+      "source_sha256": "f8b3ff9fd0247acebcb0377c46e9ba5bdd5a505831cf9aef6dafef7f8850324a",
+      "train": {
+        "median_supervised_fraction": 0.8669053171397109,
+        "q25_supervised_fraction": 0.831922697850247,
+        "q75_supervised_fraction": 0.8934891146103874,
+        "median_supported_area_m2": 40.8125,
+        "total_supported_area_m2": 11130.75
+      },
+      "development": {
+        "median_supervised_fraction": 0.8852712643455614,
+        "q25_supervised_fraction": 0.8520856947165287,
+        "q75_supervised_fraction": 0.9068421352782922,
+        "median_supported_area_m2": 50.40625,
+        "total_supported_area_m2": 5750.0
+      },
+      "frozen_check_buildings": 93,
+      "untouched_buffer_buildings": 54
+    }
+  },
+  "budget_support": [
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261113",
+      "budget": 4,
+      "supported_pixels": 25075,
+      "supported_area_m2": 1567.1875,
+      "building_ids": "SCAU-B0220;SCAU-B0068;SCAU-B0071;SCAU-B0251"
+    },
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261113",
+      "budget": 32,
+      "supported_pixels": 180682,
+      "supported_area_m2": 11292.625,
+      "building_ids": "SCAU-B0220;SCAU-B0068;SCAU-B0071;SCAU-B0251;SCAU-B0020;SCAU-B0040;SCAU-B0095;SCAU-B0102;SCAU-B0152;SCAU-B0221;SCAU-B0054;SCAU-B0273;SCAU-B0018;SCAU-B0070;SCAU-B0212;SCAU-B0085;SCAU-B0262;SCAU-B0105;SCAU-B0072;SCAU-B0025;SCAU-B0058;SCAU-B0233;SCAU-B0246;SCAU-B0084;SCAU-B0278;SCAU-B0225;SCAU-B0304;SCAU-B0036;SCAU-B0111;SCAU-B0032;SCAU-B0089;SCAU-B0162"
+    },
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261114",
+      "budget": 4,
+      "supported_pixels": 18457,
+      "supported_area_m2": 1153.5625,
+      "building_ids": "SCAU-B0168;SCAU-B0105;SCAU-B0171;SCAU-B0259"
+    },
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261114",
+      "budget": 32,
+      "supported_pixels": 169609,
+      "supported_area_m2": 10600.5625,
+      "building_ids": "SCAU-B0168;SCAU-B0105;SCAU-B0171;SCAU-B0259;SCAU-B0160;SCAU-B0278;SCAU-B0173;SCAU-B0288;SCAU-B0221;SCAU-B0068;SCAU-B0098;SCAU-B0220;SCAU-B0124;SCAU-B0233;SCAU-B0264;SCAU-B0006;SCAU-B0111;SCAU-B0256;SCAU-B0166;SCAU-B0089;SCAU-B0262;SCAU-B0041;SCAU-B0033;SCAU-B0060;SCAU-B0039;SCAU-B0310;SCAU-B0292;SCAU-B0104;SCAU-B0158;SCAU-B0036;SCAU-B0079;SCAU-B0123"
+    },
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261115",
+      "budget": 4,
+      "supported_pixels": 22023,
+      "supported_area_m2": 1376.4375,
+      "building_ids": "SCAU-B0308;SCAU-B0216;SCAU-B0158;SCAU-B0014"
+    },
+    {
+      "region": "SCAU",
+      "sampling_seed": "20261115",
+      "budget": 32,
+      "supported_pixels": 191952,
+      "supported_area_m2": 11997.0,
+      "building_ids": "SCAU-B0308;SCAU-B0216;SCAU-B0158;SCAU-B0014;SCAU-B0071;SCAU-B0095;SCAU-B0226;SCAU-B0052;SCAU-B0085;SCAU-B0040;SCAU-B0032;SCAU-B0041;SCAU-B0104;SCAU-B0172;SCAU-B0246;SCAU-B0285;SCAU-B0033;SCAU-B0027;SCAU-B0224;SCAU-B0219;SCAU-B0036;SCAU-B0162;SCAU-B0210;SCAU-B0068;SCAU-B0293;SCAU-B0223;SCAU-B0259;SCAU-B0134;SCAU-B0020;SCAU-B0079;SCAU-B0084;SCAU-B0251"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261113",
+      "budget": 4,
+      "supported_pixels": 2492,
+      "supported_area_m2": 155.75,
+      "building_ids": "B-0652;B-0612;B-0651;B-0648"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261113",
+      "budget": 32,
+      "supported_pixels": 23407,
+      "supported_area_m2": 1462.9375,
+      "building_ids": "B-0652;B-0612;B-0651;B-0648;B-0624;B-0681;B-0712;B-0503;B-0554;B-0527;B-0475;B-0625;B-0495;B-0661;B-0600;B-0643;B-0452;B-0487;B-0428;B-0641;B-0454;B-0636;B-0448;B-0511;B-0501;B-0589;B-0535;B-0468;B-0595;B-0480;B-0471;B-0553"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261114",
+      "budget": 4,
+      "supported_pixels": 3864,
+      "supported_area_m2": 241.5,
+      "building_ids": "B-0665;B-0465;B-0647;B-0458"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261114",
+      "budget": 32,
+      "supported_pixels": 27476,
+      "supported_area_m2": 1717.25,
+      "building_ids": "B-0665;B-0465;B-0647;B-0458;B-0691;B-0631;B-0468;B-0463;B-0542;B-0484;B-0605;B-0642;B-0499;B-0524;B-0420;B-0681;B-0454;B-0466;B-0667;B-0650;B-0570;B-0561;B-0457;B-0699;B-0471;B-0645;B-0495;B-0488;B-0586;B-0527;B-0641;B-0703"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261115",
+      "budget": 4,
+      "supported_pixels": 2535,
+      "supported_area_m2": 158.4375,
+      "building_ids": "B-0709;B-0635;B-0704;B-0592"
+    },
+    {
+      "region": "Beigen",
+      "sampling_seed": "20261115",
+      "budget": 32,
+      "supported_pixels": 26281,
+      "supported_area_m2": 1642.5625,
+      "building_ids": "B-0709;B-0635;B-0704;B-0592;B-0633;B-0478;B-0520;B-0629;B-0668;B-0465;B-0447;B-0690;B-0554;B-0529;B-0543;B-0528;B-0594;B-0608;B-0476;B-0611;B-0456;B-0562;B-0692;B-0648;B-0689;B-0564;B-0586;B-0707;B-0552;B-0654;B-0474;B-0464"
+    }
+  ],
+  "interpretation": "Supported pixels on the 0.25 m working grid; not full-roof area, flight cost or independent geographic sample size."
+}

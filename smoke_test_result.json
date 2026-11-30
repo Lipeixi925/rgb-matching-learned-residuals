@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "checks": {
+    "affine": {
+      "psnr": 10.786067293256236,
+      "mse": 0.08344364575192116,
+      "mae": 0.2500628864315028,
+      "pixels": 12544,
+      "gradient_mse": 0.16644375089155375
+    },
+    "local_ridge": {
+      "psnr": 10.793437430481044,
+      "mse": 0.08330215890161244,
+      "mae": 0.24982618227867143,
+      "pixels": 12544,
+      "gradient_mse": 0.1662915120493991
+    },
+    "quadratic_rgb": {
+      "psnr": 10.787895160510775,
+      "mse": 0.08340853321394445,
+      "mae": 0.24999114558525182,
+      "pixels": 12544,
+      "gradient_mse": 0.1664273964718239
+    },
+    "tiny": {
+      "parameters": 6531,
+      "zero_residual_exact": true
+    },
+    "rrdb": {
+      "parameters": 569507,
+      "zero_residual_exact": true
+    }
+  },
+  "summary": {
+    "macro_psnr": 8.672611900853337,
+    "pooled_psnr": 8.66527853517382,
+    "macro_gradient_mse": 0.18668427018947858
+  }
+}

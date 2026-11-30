@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "cells": 24,
+  "runs": 144,
+  "families": [
+    "edsr",
+    "srcnn"
+  ],
+  "paired_rows": 288,
+  "summary_rows": 48,
+  "selection_rule_recomputed": true,
+  "checkpoint_hashes_recomputed": true,
+  "evaluation_disjoint_from_fit": true,
+  "summaries_recomputed_from_building_rows": true,
+  "result_filtering": false,
+  "new_training_after_freeze": false,
+  "protocol_sha256": "95b4dfca227acf1a951a647bd66d90050df43470a6fd46b6525889a6c05e4141",
+  "code_sha256": "b644799c20c34450503023048169c020f0d44e1b3300e410b2a8a9561e94ce28",
+  "models_sha256": "72e6f9c4f4ea97cd9fb243876204f925682e627899c7e99aca04b5b0e5a0f0a3",
+  "results_sha256": "ac164ed6c9ef6e36f733055de287a1f5b75dfdd14036f0862593654bb83aa4c3",
+  "extension_results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09"
+}

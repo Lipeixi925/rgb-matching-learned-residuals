@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rows": 48,
+  "resamples": 5000,
+  "seed": 20261129,
+  "method": "paired building-level percentile bootstrap; per-building differences averaged over three optimisation seeds",
+  "source_results_sha256": "ac164ed6c9ef6e36f733055de287a1f5b75dfdd14036f0862593654bb83aa4c3",
+  "extension_results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+  "new_training_or_inference": false,
+  "output_sha256": "bc1082e2af999ba8549635941816b5db69642189b41af08fb328d63f67f61267"
+}

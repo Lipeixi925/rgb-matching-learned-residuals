@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "development_records": 390,
+  "locked_records": 60,
+  "selection_rows": 162,
+  "selection_candidate_rows": 1020,
+  "spatial_rows": 8,
+  "code_sha256": "c8feb57df3e6cf3585e8f5056ca51c9d695f8278b10675175d99e4e24862296a",
+  "final_protocol_sha256": "2d614921f933e7a08934120990e4101c1ae1595c6cca6b6161340694e412cca8",
+  "inputs": {
+    "results_development_enriched.json": "e4889b74de2449c35cece45b3d30a66d33e528c44d56746ef42c0d2af4d0086e",
+    "results_locked93_enriched.json": "378a33474925729503d4d0a675984fc31aa800e87d4f7b00ee075064811a0a8c"
+  },
+  "outputs": {
+    "budget_support_areas.csv": "1343a97c6d35107a7c4cf1188f8d155515602dd2e29bf97f36321f634d2acba7",
+    "conditional_spatial_bootstrap.csv": "4f055931d01867543b0801ade583ed9c5bccf4b86056e052df5bfcba6c6f05b2",
+    "conditional_spatial_bootstrap.json": "71b93cbaaa57f9c2e9ed9456a8088f6e1c1448e1d789886a54c8f51cdba0b3c0",
+    "dataset_summary.csv": "d8f9fd04c68954ca7586453395056866b0827638d27c6681a4da4fe03fe60f68",
+    "dataset_summary.json": "1f6c5891750bc2eba98cf850de50ed541a2d8b807adae57bea243925ab35b36e",
+    "paired_building_deltas_development.csv": "a650775957c720da2f5c267d2c9d9ff2b6df41c849532f93581840776e30282a",
+    "paired_building_deltas_locked93.csv": "a0359711cd9ad4091cbcc1ab19e3016968187d2c5db11816d36febbe7ffd1d9e",
+    "run_metrics_development.csv": "db554304235f99d4a9010fcba3eab6da3b5631cecef0a913fc5e521710056606",
+    "run_metrics_locked93.csv": "1e4c553b931be1a79793359306f578d096c9067afb0c2639a297871001b77eee",
+    "selected_configuration_frequencies.csv": "7bfd7357b28b5913ddf4a269dca0445193636a365b26dd1bbb182773979ed478",
+    "selected_configurations.csv": "396929162baade115b322fc366fcc5bdcd9694a26a9e4a1d76201d81aa2d44a0",
+    "selection_candidates.csv": "72cab392b147dc17172ec2dda385abb8bdddb106025043a08ec03f540093252d",
+    "summary_development.csv": "4eb6c95ade54bf8f945a0c10d4fa5eff9c7180e630a6015d6cc151ca46f11b39",
+    "summary_development.json": "61ee8655e654a4bb86243c9244bfc6c881206e80194554c7d5c0e6d9f8c1b2ae",
+    "summary_locked93.csv": "0188c98c80dbe078100ba7d5026c75e609a84bbf1bec8afbef4942c6df0e25f2",
+    "summary_locked93.json": "fd67b513d826b6788836109400d8de0c97da7482e5fe6dee905e73c2eb68e5d3"
+  }
+}

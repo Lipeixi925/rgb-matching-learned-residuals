@@ -1,0 +1,6 @@
+{
+  "driver_sha256": "49d92e27f5b85b124d7cd0e3ed2fd1923101717794337a6d4da426fe55e856f0",
+  "frozen_module_sha256": "037bb5e92250d768719526c606523df97682c6692ab5e3ae29e899a37cead91f",
+  "protocol_sha256": "2d614921f933e7a08934120990e4101c1ae1595c6cca6b6161340694e412cca8",
+  "scope": "JSON list/tuple canonicalisation in init_manifest only; all scientific functions remain in the frozen module"
+}

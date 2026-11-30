@@ -1,0 +1,120 @@
+{
+  "protocol_sha256": "995c00aa2af8f2a3a83877ace2dc5a7cd72056f7a2a7ac5d8807b4223dd88ba4",
+  "code_sha256": "50440db6aeaac678257052919fb2c9a7ea376a237e6dd54e88c62aa8205a3867",
+  "models_sha256": "64fda06070d51efbc3c16376d6e3dc962ac930fcba71b775668980578b171f0b",
+  "v1_protocol_sha256": "95b4dfca227acf1a951a647bd66d90050df43470a6fd46b6525889a6c05e4141",
+  "v1_verification_sha256": "6ab1014145f7b36a0fcc4f44e2fc2cadc3e10c3a58204679a9efd6312d8992b2",
+  "v1_results_sha256": "ac164ed6c9ef6e36f733055de287a1f5b75dfdd14036f0862593654bb83aa4c3",
+  "extension_results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+  "long_cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    }
+  ],
+  "rcan_cells": [
+    {
+      "region": "SCAU",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "SCAU",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Beigen",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Harlem",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "real",
+      "sampling_seed": 20261113,
+      "budget": 32
+    },
+    {
+      "region": "Steinhatchee",
+      "task": "controlled",
+      "sampling_seed": 20261113,
+      "budget": 32
+    }
+  ],
+  "long_schedule": {
+    "learning_rate": 0.0001,
+    "steps": 20000,
+    "checkpoints": [
+      1000,
+      2000,
+      4000,
+      8000,
+      12000,
+      16000,
+      20000
+    ]
+  },
+  "rcan_schedule": {
+    "learning_rates": [
+      0.0001,
+      0.0003,
+      0.001
+    ],
+    "checkpoints": [
+      500,
+      1000,
+      2000,
+      4000
+    ]
+  },
+  "optimisation_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_seed": 42,
+  "model_check": {
+    "rcan": {
+      "parameters": 4136724,
+      "convolution_macs": 16795853824
+    }
+  },
+  "model_check_edsr": {
+    "parameters": 1227340,
+    "convolution_macs": 5018222592
+  },
+  "python": "3.11.15",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "created_utc": "2026-11-28T08:13:36Z"
+}

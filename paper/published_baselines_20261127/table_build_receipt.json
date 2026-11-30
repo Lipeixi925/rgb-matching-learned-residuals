@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "main_rows": 8,
+  "supplement_rows": 24,
+  "selection_rows": 48,
+  "source_results_sha256": "ac164ed6c9ef6e36f733055de287a1f5b75dfdd14036f0862593654bb83aa4c3",
+  "verification_sha256": "6ab1014145f7b36a0fcc4f44e2fc2cadc3e10c3a58204679a9efd6312d8992b2",
+  "tables_sha256": "4ebf51779218a4cf0c85b1ca93fa714d9b1b301ec93b8b24475e8fe5989c75b8",
+  "aggregates_sha256": "b0965a6cac4718e1466f2eed9698c24217f45a064bfe53cfc83db148f8270a05",
+  "scientific_values_recalculated": false
+}

@@ -1,0 +1,45 @@
+{
+  "baselines": {
+    "edsr": {
+      "parameters": 1227340,
+      "convolution_macs": 5018222592
+    },
+    "srcnn": {
+      "parameters": 69251,
+      "convolution_macs": 1132986368
+    }
+  },
+  "residual_model": {
+    "cmcnn": {
+      "parameters": 11011,
+      "convolution_macs": 179306496
+    },
+    "cmrrdb": {
+      "parameters": 10938,
+      "convolution_macs": 177684480
+    },
+    "fsgr": {
+      "trainable_parameters": 11011,
+      "fixed_low_pass_macs": 1228800,
+      "unit_gates_equal_cmcnn": true,
+      "zero_gates_equal_affine": true,
+      "cnn_to_rrdb_mac_ratio": 1.0091286307053942,
+      "fsgr_to_rrdb_mac_ratio": 1.0160442600276625
+    }
+  },
+  "comparison_basis": "matched supervision budget, not matched compute",
+  "input_shapes": {
+    "edsr": [
+      1,
+      3,
+      64,
+      64
+    ],
+    "srcnn": [
+      1,
+      3,
+      128,
+      128
+    ]
+  }
+}

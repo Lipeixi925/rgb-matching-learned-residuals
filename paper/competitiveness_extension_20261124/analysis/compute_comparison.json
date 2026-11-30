@@ -1,0 +1,18 @@
+{
+  "cmcnn": {
+    "parameters": 11011,
+    "convolution_macs": 179306496
+  },
+  "cmrrdb": {
+    "parameters": 10938,
+    "convolution_macs": 177684480
+  },
+  "fsgr": {
+    "trainable_parameters": 11011,
+    "fixed_low_pass_macs": 1228800,
+    "unit_gates_equal_cmcnn": true,
+    "zero_gates_equal_affine": true,
+    "cnn_to_rrdb_mac_ratio": 1.0091286307053942,
+    "fsgr_to_rrdb_mac_ratio": 1.0160442600276625
+  }
+}

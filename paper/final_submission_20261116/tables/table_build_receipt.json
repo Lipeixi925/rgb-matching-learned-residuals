@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "verification_sha256": "0e42d96d3f29ce2c97015bf20b39bab9733e5ef9c80c82eef3bc7a73429eef5d",
+  "analysis_manifest_sha256": "8000c27ed9bbbb2ba5048ead6b3f6dd7bfcaf30851c7f061972e971043411d4a",
+  "inputs": {
+    "runs\\external_crasar_steinhatchee_alpha_20261114\\result.json": "3a2c0f155cd048f6d417b6d4b2a695cc1fc65fd5ef2207aa7b90eb6db8c3079e",
+    "runs\\independent_harlem_20261114\\all_results.json": "46116247bbf097abd6375ccb2b0d31e0e8ab0e6d2f9b68018282940300cfa290",
+    "runs\\independent_harlem_20261114\\posthoc_mask_sensitivity.json": "7a10fd705e3b747e934ebb3f560efadab587509024f05f4cb05170731689a21c"
+  },
+  "extension_inputs": {
+    "paper\\competitiveness_extension_20261124\\extension_verification.json": "5e2a887e6fb14c4b4acc284e301e1005fe33a8d5e0c6ae3664e19728e7aa7b53",
+    "paper\\competitiveness_extension_20261124\\analysis\\paired_radiometric_summary.csv": "39692bc766f255734018ad04561f6874625cd3144e6cee249336b5f66e1ab6f6",
+    "paper\\competitiveness_extension_20261124\\analysis\\paired_geometry_deltas.csv": "b3c39271e426ed4663c266a2f9b5a1569c42e761e79428c2fbc57d6bb2311ba6",
+    "paper\\competitiveness_extension_20261124\\analysis\\selection_summary.csv": "c113e484e9af2389fb9fc5592f715d1ac66acf4682efc2dee5c8c2946a8873bb",
+    "paper\\competitiveness_extension_20261124\\registration\\SCAU_registration.json": "fb78b45a9b49ce0d4c962e17805dec0b4805895112b08c02c82321a22486b089",
+    "paper\\competitiveness_extension_20261124\\registration\\Beigen_registration.json": "25567d0b992ae36f90e10cc2fffbf0a9047b159091255742f0151d064183c086",
+    "paper\\competitiveness_extension_20261124\\registration\\Harlem_registration.json": "6dfc6da731e84679db784c457f0561579cb48540cc793f19abf7d7a339c1525e",
+    "paper\\competitiveness_extension_20261124\\registration\\Steinhatchee_registration.json": "147b7d1d0bb8e8f1bc55d691c091c178cbd3d190e0e1684b78f762aa3a6ec92e"
+  },
+  "baseline_inputs": {
+    "paper\\published_baselines_20261127\\verification.json": "6ab1014145f7b36a0fcc4f44e2fc2cadc3e10c3a58204679a9efd6312d8992b2",
+    "paper\\published_baselines_20261127\\tables.json": "4ebf51779218a4cf0c85b1ca93fa714d9b1b301ec93b8b24475e8fe5989c75b8",
+    "paper\\published_baselines_20261127\\table_build_receipt.json": "afe91be52f10d147aaceaf2db4c3d88b9b501c9cbbddcc7ec34eb5438e605600",
+    "paper\\published_baselines_20261127\\analysis\\baseline_run_metrics.csv": "89b92a068f2d2eebf40f37a1098e11c660a85865006c9c550f29470027a0a084",
+    "paper\\published_baselines_20261127\\analysis\\paired_deltas.csv": "3d3c2ffbc0128d90b6c878b265cf5ac1c465e1206bf1523e58867edcd1db0ed8",
+    "paper\\published_baselines_20261127\\analysis\\baseline_summary.csv": "4a6c21a558153e0e5ce2652563a58a016abac048cc1d45759847f33ea3e291ce"
+  },
+  "addendum_inputs": {
+    "paper\\published_baselines_addendum_20261129\\verification.json": "d82b592b0fbe1841d105ea82a9fe6aa1ccaacec50e21e02dbfb7b2416ee92542",
+    "paper\\published_baselines_addendum_20261129\\tables.json": "40bda9407eb59dc3956c3c3600419e7ef75cbf298db85244736e37e443a60390",
+    "paper\\published_baselines_addendum_20261129\\table_build_receipt.json": "9c8c8f6e71852f450f6824af6373b91a215df2c24c7daaca66edef07889f46a4",
+    "paper\\published_baselines_addendum_20261129\\analysis\\bootstrap_affine.csv": "bc1082e2af999ba8549635941816b5db69642189b41af08fb328d63f67f61267",
+    "paper\\published_baselines_addendum_20261129\\analysis\\addendum_paired_deltas.csv": "c62b0938c4db9f47d2d40903ec2726de4b8289315f48206322ea3efbdd54e6c9",
+    "paper\\published_baselines_addendum_20261129\\analysis\\rcan_summary.csv": "552e6edba05a278bcb787a0dbecd9e488ac8918f951d5b5c0d168e9aed566778"
+  },
+  "diagnostic_inputs": {
+    "metric_concordance_receipt.json": "a9b90b3f669960c14a4b9cf71ecaef68eb7c759ed80cec866e27e2f3c89b0bae"
+  },
+  "table_counts": {
+    "main": 10,
+    "supplement": 15
+  },
+  "outputs": {
+    "manuscript_tables.json": "67237d0b619c8c4b6194b704c75edf60f3f005763aa5cb3f47b60d7ce2e3aa1f",
+    "supplement_tables.json": "483edb61f79eea292892ed5a88599cf052eaba977021d2d6053099fe0d92f0ce",
+    "metric_concordance.csv": "7288b2e45a6fe48c633e3d1d204dfcc82b6935150ab2798b0dfd34e24bf88e72",
+    "metric_concordance_receipt.json": "a9b90b3f669960c14a4b9cf71ecaef68eb7c759ed80cec866e27e2f3c89b0bae"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "models_and_data": {
+    "model_check": {
+      "cmcnn": {
+        "parameters": 11011,
+        "convolution_macs": 179306496
+      },
+      "cmrrdb": {
+        "parameters": 10938,
+        "convolution_macs": 177684480
+      },
+      "fsgr": {
+        "trainable_parameters": 11011,
+        "fixed_low_pass_macs": 1228800,
+        "unit_gates_equal_cmcnn": true,
+        "zero_gates_equal_affine": true,
+        "cnn_to_rrdb_mac_ratio": 1.0091286307053942,
+        "fsgr_to_rrdb_mac_ratio": 1.0160442600276625
+      }
+    },
+    "external_counts": {
+      "Harlem": {
+        "annotations": 986,
+        "eligible": 391,
+        "train": 165,
+        "val": 176,
+        "excluded": {
+          "not_no_damage_in_both": 587,
+          "duplicate_or_missing_id": 8,
+          "spatial_buffer": 50
+        },
+        "satellite_annotations": 980,
+        "legacy_pairs_exact": 341
+      },
+      "Steinhatchee": {
+        "annotations": 619,
+        "eligible": 511,
+        "train": 237,
+        "val": 246,
+        "excluded": {
+          "not_no_damage": 108,
+          "spatial_buffer": 28
+        }
+      }
+    }
+  },
+  "selection_and_final": {
+    "candidate_rows": 432,
+    "gate_candidate_rows": 600,
+    "final_neural_runs": 144
+  },
+  "evaluation": {
+    "method_run_records": 264,
+    "building_method_rows": 38610,
+    "results_sha256": "51f48d14aadcabdfdc9e2a29cf329ba8d78b960471ded665c71ef13c506ddd09",
+    "evaluation_gate_sha256": "3c4acc6d8532c5ba3d87ce15ff5ce2b84f8e32c4f78de4859984ae8dcc260036"
+  },
+  "registration": {
+    "regions": {
+      "SCAU": {
+        "training": 107,
+        "testing": 42
+      },
+      "Beigen": {
+        "training": 148,
+        "testing": 85
+      },
+      "Harlem": {
+        "training": 237,
+        "testing": 131
+      },
+      "Steinhatchee": {
+        "training": 82,
+        "testing": 60
+      }
+    },
+    "receipt_sha256": "77144588b0732da9863a3e935b68e6df3bdba7c401f3d5c77115003b5f5b9649",
+    "not_surveyed_ground_control": true
+  },
+  "postevaluation": {
+    "geometry": {
+      "runs": 264,
+      "building_rows": 38610,
+      "receipt_sha256": "aa37fe7a01740f841b7e2d25ea88ae68922d6a4af2dd81a7598f275893ba56ad"
+    },
+    "analysis": {
+      "receipt_sha256": "0bf586b3b67076e7a6f8402fb41e11d725e3566ecbd489df29f31b118eb16d25",
+      "outputs": 8,
+      "independently_recomputed_geometry_pairs": 360
+    }
+  },
+  "frozen_submission_package": {
+    "files_verified": 7,
+    "unchanged": true
+  },
+  "author_approval": "NOT_AUTHOR_APPROVED",
+  "prospective_blind_validation": false,
+  "surveyed_geometric_accuracy": false
+}

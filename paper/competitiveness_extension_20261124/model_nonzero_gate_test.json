@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "nonzero_correction": true,
+  "unit_gates_max_abs_error": 1.1920928955078125e-07,
+  "zero_gates_max_abs_error": 0.0,
+  "mixed_gates_max_abs_error": 0.0,
+  "scientific_data_accessed": false,
+  "models_sha256": "15ea4879ac8c3d38f5ab0ac970331d82e8de72e2c1ee7d7d2998a33b38203692",
+  "code_sha256": "d92de0d6976c5cce9b88d254990d5382a0632f3614145528747d24247c3c9d6f"
+}
